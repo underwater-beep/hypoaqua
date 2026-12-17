@@ -1,0 +1,1 @@
+import"https://cdn.jsdelivr.net/npm/epubjs/dist/epub.min.js";

@@ -1,0 +1,1 @@
+{"name":"prerender","compatibilityDate":"2026-12-17","compatibilityFlags":["nodejs_als"],"env":{"SESSION":{"type":"kv"},"IMAGES":{"type":"images"}},"manifest":{"type":"partial","mainModule":"prerender-entry.Py59w7a7.mjs","modules":{}}}
